@@ -1,0 +1,6 @@
+{
+  "name":"dem-mua-webgl",
+  "private":true,
+  "scripts":{"studio":"node studio.cjs","film":"node render.cjs"},
+  "dependencies":{"playwright-core":"1.66.0"}
+}

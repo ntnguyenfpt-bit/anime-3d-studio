@@ -1,0 +1,10 @@
+* text=auto eol=lf
+/v5/** -text
+/V5.sha256.json -text
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.zip binary
+*.m4a binary
+*.wav binary
+*.webp binary

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src data:;media-src data:;connect-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cổ Chân Nhân · Xem cảnh</title>
+<!-- @@LICENSE@@ -->
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090f1b;color:#e5ebf8;font:15px system-ui,sans-serif;display:grid;min-height:100dvh;place-items:center}
+main{width:min(96vw,1400px,calc(156dvh - 116px));position:relative}canvas{display:block;width:100%;height:auto}section{display:flex;align-items:center;gap:12px;padding:14px 0;flex-wrap:wrap}
+button{background:#202e48;color:#ecf2ff;font:inherit;border:1px solid #3a5274;min-width:38px;height:34px;border-radius:6px;cursor:pointer}button:hover{background:#334a68}#play{width:75px;color:#ffe0a2}
+#seek{accent-color:#e3c181;flex:1;min-width:110px}#name{color:#d6bc8d}#count{white-space:pre;font:13px monospace}#sub{position:absolute;top:49cqw;transform:translateY(-55%);text-align:center;white-space:pre-wrap;width:100%;font:bold 2.5cqw Arial;color:white;text-shadow:1px 1px 2px black,0 0 4px black,-1px -1px 2px black}main{container-type:inline-size}
+@media(max-width:660px){main{width:97vw}section{gap:6px}#name{width:100%}#count{font-size:11px}}
+</style></head><body>
+<main id="viewer"><div id="status">Đang dựng cảnh…</div><div id="sub"></div>
+<section><span id="name"></span><button id="prev" aria-label="Khung trước">‹</button><button id="play">Phát</button><button id="next" aria-label="Khung sau">›</button>
+<input id="seek" aria-label="Khung hình" type="range" min="0" value="0"><span id="count"></span></section><audio id="sound" preload="auto" @@SOUND@@></audio></main>
+<script>@@THREE@@</script>
+<script>@@CODE@@</script></body></html>

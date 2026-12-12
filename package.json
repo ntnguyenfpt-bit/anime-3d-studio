@@ -1,0 +1,1 @@
+{"name":"co-chan-nhan-v5","version":"5.0.0","private":true,"description":"Dự án hoạt hình Cổ Chân Nhân","scripts":{"test":"node ccn.cjs test","verify":"node ccn.cjs verify"},"engines":{"node":">=20"},"dependencies":{"playwright-core":"1.66.0"}}
